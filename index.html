@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#170d1d">
+<title>محمود ❤️ لوجي | حكايتنا</title>
+<style>
+:root{--bg:#100b18;--panel:#21172b;--pink:#ff9fc4;--cream:#ffe8f0;--muted:#cbb7c9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 10% 0%,#542742 0,transparent 35%),radial-gradient(ellipse at 90% 65%,#33264f 0,transparent 35%),var(--bg);min-height:100vh}
+button,input{font:inherit}button{cursor:pointer;border:0;color:white;font-weight:bold;border-radius:14px;padding:13px 18px;background:linear-gradient(130deg,#ff82b4,#9d5cc2);box-shadow:0 8px 24px #0003;transition:transform .25s,filter .25s}
+button:hover{filter:brightness(1.12);transform:translateY(-2px)}button:active{transform:scale(.96)}
+input{width:100%;border:1px solid #ffffff35;background:#120d1c;color:#fff;padding:13px;border-radius:13px;text-align:center;margin:8px 0 12px;outline:none}
+input:focus{border-color:var(--pink);box-shadow:0 0 0 3px #ff9fc422}
+.hidden{display:none!important}
+.gate{min-height:100svh;display:grid;place-items:center;padding:22px;background:radial-gradient(circle at center,#5b2c4a 0,transparent 48%)}
+.gate-card{width:min(440px,100%);padding:32px 24px;text-align:center;border:1px solid #ffffff2b;border-radius:28px;background:#21172bea;box-shadow:0 25px 90px #0008;animation:rise .9s ease both}
+.gate-card .big{font-size:55px;animation:heartbeat 1.5s infinite}.gate-card h1{color:var(--cream);font-size:30px}.gate-card p{color:var(--muted);line-height:2}
+header{position:sticky;top:0;z-index:5;text-align:center;padding:15px;background:#100b18eF;border-bottom:1px solid #ffffff1c;color:var(--cream);backdrop-filter:blur(14px)}
+main{width:min(940px,93%);margin:auto;padding:22px 0 55px}
+.hero{text-align:center;padding:28px 10px 16px}.hero .heart{font-size:48px;animation:heartbeat 1.7s infinite}.hero h1{font-size:clamp(30px,7vw,50px);color:var(--pink);margin:8px}.hero p{line-height:2;color:var(--muted)}
+section{margin:20px 0;padding:22px;border-radius:25px;background:linear-gradient(145deg,#2a1b34ed,#1c1427ed);border:1px solid #ffffff19;box-shadow:0 14px 40px #0002}
+h2{color:var(--pink);margin:0 0 15px;font-size:23px}.subtle{color:var(--muted);font-size:13px;line-height:1.9}
+.music-player{width:100%;accent-color:#ff91ba;margin-top:8px}
+.locks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
+.lock{padding:17px;border-radius:18px;background:#ffffff09;border:1px solid #ffffff19;transition:transform .3s,border-color .3s}
+.lock:nth-child(3n+1){border-top:3px solid #ff9fc4}.lock:nth-child(3n+2){border-top:3px solid #b69aff}.lock:nth-child(3n){border-top:3px solid #8dd9d1}
+.lock h3{color:var(--cream);margin:0 0 8px}.lock p{color:#e8d8e5;line-height:1.8;min-height:45px}
+.answer{display:none;margin-top:12px;padding:14px;border-radius:14px;background:#ff9fc416;color:#ffe8f0;line-height:2;border:1px solid #ff9fc433}
+.error{color:#ffb4cb;min-height:20px;font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:17px}
+.photo-card{padding:9px;background:#ffffff0a;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.photo-card img{display:block;width:100%;height:290px;object-fit:cover;border-radius:10px;cursor:zoom-in;transition:transform .5s}
+.photo-card figcaption{text-align:center;color:var(--cream);padding:11px 4px 4px;font-weight:bold}
+.photo-card:nth-child(4n+1){border:3px solid #f7a9c9;border-radius:18px 5px 18px 5px;transform:rotate(-1deg)}
+.photo-card:nth-child(4n+2){border:3px double #c1a8ff;border-radius:5px 20px 5px 20px;transform:rotate(1deg)}
+.photo-card:nth-child(4n+3){border:3px dashed #8ed9d0;border-radius:24px;transform:rotate(-.6deg)}
+.photo-card:nth-child(4n){border:4px ridge #e5c27f;border-radius:10px 25px 10px 25px;transform:rotate(.7deg)}
+.photo-card:hover{transform:translateY(-5px) rotate(0) scale(1.015);box-shadow:0 15px 35px #0006}
+.video-wrap{padding:12px;border-radius:20px;background:#100b18;border:1px solid #ffffff20;margin:15px 0}
+video{display:block;width:100%;max-height:560px;border-radius:13px;background:#050407}
+.photo-lock{max-width:400px;margin:auto;text-align:center;padding:18px;border-radius:18px;background:#ffffff09;border:1px solid #ffffff1c}
+.last{text-align:center}.last h2{font-size:clamp(23px,5vw,36px);line-height:1.8}
+.assistant-note{background:linear-gradient(135deg,#34213c,#1b2032);border:1px solid #c5a7ff66}
+.assistant-note p{line-height:2;color:#f4e8f2;margin-bottom:0}
+footer{text-align:center;color:var(--muted);padding:24px}
+.modal{position:fixed;inset:0;z-index:20;background:#08050bdc;display:grid;place-items:center;padding:20px}
+.modal img{max-width:min(92vw,760px);max-height:86vh;object-fit:contain;border:5px solid #ffb5d1;border-radius:20px;box-shadow:0 20px 80px #0009}
+.float-heart{position:fixed;z-index:0;pointer-events:none;animation:floatUp 3.5s ease-out forwards;font-size:20px}
+main,header,footer{position:relative;z-index:1}
+.pop{animation:pop .55s cubic-bezier(.2,.8,.2,1) both}.slide{animation:slide .65s ease both}.glow{animation:glow .8s ease both}
+@keyframes heartbeat{50%{transform:scale(1.13)}}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.7)}70%{transform:scale(1.06)}100%{opacity:1;transform:scale(1)}}
+@keyframes slide{from{opacity:0;transform:translateX(35px)}to{opacity:1;transform:none}}
+@keyframes glow{0%{filter:blur(5px);opacity:.2}60%{filter:blur(0);box-shadow:0 0 45px #ff9fc455}100%{opacity:1}}
+@keyframes floatUp{from{opacity:1;transform:translateY(0) rotate(0)}to{opacity:0;transform:translateY(-170px) rotate(30deg)}}
+@media(max-width:520px){section{padding:17px}.photo-card img{height:260px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div id="gate" class="gate">
+ <div class="gate-card">
+  <div class="big">🔐💗</div><h1>محمود ❤️ لوجي</h1>
+  <p>أهلاً بيكي في حكايتنا الصغيرة… اكتبي كلمة السر عشان تفتحي الموقع.</p>
+  <input id="sitePassword" type="password" placeholder="كلمة سر الموقع" autocomplete="off">
+  <button id="enterBtn">افتحي عالمنا ❤️</button><div class="error" id="gateError"></div>
+ </div>
+</div>
+<audio id="song" preload="auto" loop><source src="assets/song.mp3" type="audio/mpeg"></audio>
+<div id="site" class="hidden">
+<header>محمود ❤️ لوجي — حكايتنا</header>
+<main>
+ <div class="hero"><div class="heart">💗</div><h1>محمود ❤️ لوجي</h1><p>تفاصيل صغيرة وذكريات حلوة… وكل صورة وراها حكاية.</p></div>
+ <section id="musicSection"><h2>🎵 أغنيتنا</h2><p class="subtle">الأغنية بتبدأ بعد كلمة سر الموقع. وهتتقفّل تلقائياً أول ما أي فيديو يشتغل.</p><audio id="songControls" class="music-player" controls preload="metadata"><source src="assets/song.mp3" type="audio/mpeg"></audio></section>
+ <section><h2>💌 خمس رسائل سرّية</h2><div class="locks">
+  <article class="lock"><h3>💌 الرسالة الأولى</h3><p>رسالة صغيرة مستنياكي.</p><input id="p1" placeholder="كلمة السر 1"><button data-unlock="1">افتحي الرسالة</button><div class="error" id="e1"></div><div class="answer" id="a1">وجودك بيخلّي الأيام العادية أحلى، وبيفكّرني إن أجمل الحاجات ساعات بتكون بسيطة ❤️</div></article>
+  <article class="lock"><h3>🌷 الرسالة الثانية</h3><p>كلمتين مخصوص ليكي.</p><input id="p2" placeholder="كلمة السر 2"><button data-unlock="2">افتحي الرسالة</button><div class="error" id="e2"></div><div class="answer" id="a2">أتمنى تفضلي دايماً مبسوطة، وتكون أيامك مليانة راحة وذكريات حلوة 🌷</div></article>
+  <article class="lock"><h3>✨ الرسالة الثالثة</h3><p>عن الحكاية اللي بتكبر.</p><input id="p3" placeholder="كلمة السر 3"><button data-unlock="3">افتحي الرسالة</button><div class="error" id="e3"></div><div class="answer" id="a3">أحلى حكاية هي اللي فيها تفاهم وصدق واهتمام، وكل يوم فيها بداية لطيفة ✨</div></article>
+  <article class="lock"><h3>🦋 الرسالة الرابعة</h3><p>أمنية حلوة من القلب.</p><input id="p4" placeholder="كلمة السر 4"><button data-unlock="4">افتحي الرسالة</button><div class="error" id="e4"></div><div class="answer" id="a4">يا رب كل خطوة جاية تقرّبك من أحلامك، وتلاقي في كل يوم سبب جديد للفرحة 🦋</div></article>
+  <article class="lock"><h3>❤️ الرسالة الخامسة</h3><p>آخر رسالة من الخمس.</p><input id="p5" placeholder="كلمة السر 5"><button data-unlock="5">افتحي الرسالة</button><div class="error" id="e5"></div><div class="answer" id="a5">إنتِ شخص غالي، ووجودك ذكرى جميلة. ربنا يديم بينا الاحترام والمودة ❤️</div></article>
+ </div><p class="subtle">كلمات السر بالترتيب: 1، 2، 3، 4، 5.</p></section>
+ <section><h2>🎬 فيديوهاتنا</h2><p class="subtle">أول ما تشغّلي أي فيديو، الأغنية هتقف لوحدها.</p>
+  <div class="video-wrap"><video controls playsinline preload="metadata"><source src="assets/video-1.mp4" type="video/mp4"></video></div>
+  <div class="video-wrap"><video controls playsinline preload="metadata"><source src="assets/video-2.mp4" type="video/mp4"></video></div>
+  <div class="video-wrap"><video controls playsinline preload="metadata"><source src="assets/video-3.mp4" type="video/mp4"></video></div>
+ </section>
+ <section><h2>📸 ألبوم الذكريات</h2><p class="subtle">كل صورة ليها برواز مختلف. دوسي على الصورة عشان تكبريها.</p>
+  <div class="gallery">
+   <figure class="photo-card"><img src="assets/mahmoud-1.jpg" alt="محمود" loading="lazy"><figcaption>محمود ❤️</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-1.jpg" alt="لوجي" loading="lazy"><figcaption>ذكرى جميلة 🌷</figcaption></figure>
+   <figure class="photo-card"><img src="assets/mahmoud-2.jpg" alt="محمود" loading="lazy"><figcaption>لقطة مميزة ✨</figcaption></figure>
+   <figure class="photo-card"><img src="assets/mahmoud-3.jpg" alt="محمود" loading="lazy"><figcaption>ضحكة وذكرى ❤️</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-2.jpg" alt="لوجي" loading="lazy"><figcaption>لوجي 🌸</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-3.jpg" alt="لوجي" loading="lazy"><figcaption>يوم حلو 💗</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-4.jpg" alt="لوجي" loading="lazy"><figcaption>أجمل الذكريات 🌹</figcaption></figure>
+  </div>
+ </section>
+ <section class="assistant-note"><h2>✉️ رسالة إضافية</h2><p>منّي ليكم: خلي كل ذكرى حلوة تفضل سبب للامتنان، وخلي الكلام الطيب والاحترام والاهتمام أساس أي حكاية جميلة. أتمنى لكم أيام مليانة نجاح وراحة وضحك من القلب. 💜</p></section>
+ <section class="last"><h2>🌹 وآخر حاجة…</h2><div id="photoLock" class="photo-lock"><p class="subtle">فيه مفاجأة أخيرة مستنياكي ❤️</p><input id="photoPassword" type="password" placeholder="كلمة سر الصور الأخيرة"><button id="photoBtn">افتحي المفاجأة 🌹</button><div class="error" id="photoError"></div></div>
+  <div id="finalReveal" class="hidden"><h2>إنتي أحسن حاجة حصلتلي في حياتي ❤️</h2><div class="gallery">
+   <figure class="photo-card"><img src="assets/logy-1.jpg" alt="لوجي"><figcaption>لوجي ❤️</figcaption></figure>
+   <figure class="photo-card"><img src="assets/mahmoud-1.jpg" alt="محمود"><figcaption>محمود ❤️</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-2.jpg" alt="لوجي"><figcaption>ذكرى جميلة 🌷</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-3.jpg" alt="لوجي"><figcaption>أجمل لحظة 💗</figcaption></figure>
+   <figure class="photo-card"><img src="assets/logy-4.jpg" alt="لوجي"><figcaption>دايماً بخير 🌹</figcaption></figure>
+  </div></div>
+ </section>
+</main><footer>اتعمل بحب ❤️ محمود &amp; لوجي</footer>
+</div>
+<div id="lightbox" class="modal hidden"><img id="largePhoto" alt="صورة مكبرة"></div>
+<script>
+const $=id=>document.getElementById(id);
+function hearts(){for(let i=0;i<7;i++){const h=document.createElement('span');h.className='float-heart';h.textContent=['💗','💕','✨','🌸'][Math.floor(Math.random()*4)];h.style.left=(8+Math.random()*84)+'%';h.style.bottom='12%';document.body.appendChild(h);setTimeout(()=>h.remove(),3600)}}
+function animate(el,cls){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls)}
+function enterSite(){
+ if($('sitePassword').value.trim()==='love'){
+  $('gate').classList.add('hidden');$('site').classList.remove('hidden');animate($('site'),'glow');hearts();
+  const s=$('song');s.volume=.65;const p=s.play();if(p&&p.catch)p.catch(()=>{$('musicSection').scrollIntoView({behavior:'smooth'});});
+ }else{$('gateError').textContent='كلمة السر مش صحيحة، جرّبي تاني 💗';animate($('gateError'),'pop')}
+}
+$('enterBtn').addEventListener('click',enterSite);
+$('sitePassword').addEventListener('keydown',e=>{if(e.key==='Enter')enterSite()});
+document.querySelectorAll('[data-unlock]').forEach(btn=>btn.addEventListener('click',()=>{
+ const n=btn.dataset.unlock,answer=$('a'+n);
+ if($('p'+n).value.trim()===n){answer.style.display='block';animate(answer,'pop');$('e'+n).textContent='';hearts()}
+ else{$('e'+n).textContent='كلمة السر مش صحيحة، جرّبي تاني ❤️';animate($('e'+n),'slide')}
+}));
+$('photoBtn').addEventListener('click',()=>{
+ if($('photoPassword').value.trim()==='بحبك'){$('photoLock').classList.add('hidden');$('finalReveal').classList.remove('hidden');animate($('finalReveal'),'glow');hearts()}
+ else{$('photoError').textContent='كلمة السر مش صحيحة ❤️';animate($('photoError'),'pop')}
+});
+const song=$('song');
+document.querySelectorAll('video').forEach(v=>{
+ v.addEventListener('play',()=>{song.pause();document.querySelectorAll('video').forEach(other=>{if(other!==v)other.pause()})});
+});
+$('songControls').addEventListener('play',()=>{document.querySelectorAll('video').forEach(v=>v.pause())});
+document.querySelectorAll('.photo-card img').forEach(img=>img.addEventListener('click',()=>{$('largePhoto').src=img.src;$('lightbox').classList.remove('hidden');animate($('lightbox img'),'pop')}));
+$('lightbox').addEventListener('click',()=>$('lightbox').classList.add('hidden'));
+document.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>{if(!b.dataset.unlocK && b.id!=='enterBtn' && b.id!=='photoBtn')animate(b,'pop')}));
+</script>
+</body></html>
